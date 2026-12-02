@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Home, BookOpen, LayoutDashboard, Mail, Code2, Menu, X, ChevronLeft, ChevronRight } from "lucide-react"
+import { Home, BookOpen, LayoutDashboard, Mail, Code2, Menu, X, ChevronLeft, ChevronRight, Mountain } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { useState, useEffect } from "react"
 
@@ -24,6 +24,12 @@ const navigation = [
     href: "/dashboard",
     icon: LayoutDashboard,
     description: "Analytics & Insights",
+  },
+  {
+    name: "北アルプス",
+    href: "/alps",
+    icon: Mountain,
+    description: "山の地図と逸話",
   },
   {
     name: "Contact",
